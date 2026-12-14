@@ -1,0 +1,9 @@
+{
+    "id": "reference_002",
+    "original_image": "reference_002_original.png",
+    "processed_image": "reference_002_processed.png",
+    "expected_text": "-68,0106,7",
+    "latitude": -68.0,
+    "longitude": 106.7,
+    "verified_manually": true
+}

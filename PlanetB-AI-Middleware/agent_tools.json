@@ -1,0 +1,110 @@
+[
+    {
+        "name": "observe",
+        "description": "Capture the current game screenshot. Use this tool to inspect the game world, buildings, menus and user interface. All screen coordinates are relative to the game window.",
+        "parameters": {
+            "type": "object",
+            "properties": {},
+            "required": [],
+            "additionalProperties": false
+        }
+    },
+    {
+        "name": "move_mouse",
+        "description": "Move the mouse to a position inside the game window without clicking. Use this to inspect tiles, buildings and tooltips.",
+        "parameters": {
+            "type": "object",
+            "properties": {
+                "x": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "description": "Horizontal pixel coordinate."
+                },
+                "y": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "description": "Vertical pixel coordinate."
+                }
+            },
+            "required": [
+                "x",
+                "y"
+            ],
+            "additionalProperties": false
+        }
+    },
+    {
+        "name": "click",
+        "description": "Click a position inside the game window. Use this to select buildings, interact with menus or place buildings on hex tiles. Inspect the current screenshot before choosing a position.",
+        "parameters": {
+            "type": "object",
+            "properties": {
+                "x": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "description": "Horizontal pixel coordinate."
+                },
+                "y": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "description": "Vertical pixel coordinate."
+                },
+                "button": {
+                    "type": "string",
+                    "enum": [
+                        "left",
+                        "right"
+                    ],
+                    "description": "Mouse button to click."
+                }
+            },
+            "required": [
+                "x",
+                "y",
+                "button"
+            ],
+            "additionalProperties": false
+        }
+    },
+    {
+        "name": "press_key",
+        "description": "Press an allowed keyboard key. W moves the camera up, A moves it left, S moves it down, D moves it right. Escape may close menus or cancel the current selection.",
+        "parameters": {
+            "type": "object",
+            "properties": {
+                "key": {
+                    "type": "string",
+                    "enum": [
+                        "w",
+                        "a",
+                        "s",
+                        "d",
+                        "esc"
+                    ]
+                }
+            },
+            "required": [
+                "key"
+            ],
+            "additionalProperties": false
+        }
+    },
+    {
+        "name": "wait",
+        "description": "Wait while the game continues running. Use this to allow production, transport or other game processes to progress.",
+        "parameters": {
+            "type": "object",
+            "properties": {
+                "seconds": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 30
+                }
+            },
+            "required": [
+                "seconds"
+            ],
+            "additionalProperties": false
+        }
+    }
+]
