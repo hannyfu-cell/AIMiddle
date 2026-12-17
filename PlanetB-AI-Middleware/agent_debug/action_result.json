@@ -1,0 +1,28 @@
+{
+    "provider": {
+        "provider": "Google Gemini",
+        "model": "gemini-3.5-flash-lite"
+    },
+    "objective": "Locate the research objective panel\n        at the top of the game screen.\n\n        Move the mouse to the center of the\n        research objective text.\n\n        Use pixel coordinates relative to the\n        original screenshot.\n\n        Do not click.\n\n        Select the move_mouse tool.",
+    "decision": {
+        "name": "move_mouse",
+        "arguments": {
+            "x": 508,
+            "y": 82
+        }
+    },
+    "execution": {
+        "success": true,
+        "action": "move_mouse",
+        "camera_action": false,
+        "screen_model_invalidated": false
+    },
+    "usage": {
+        "input_tokens": 1344,
+        "output_tokens": 21,
+        "thinking_tokens": null,
+        "total_tokens": 1365,
+        "duration_seconds": 3.25
+    },
+    "target_verified": false
+}

@@ -1,0 +1,290 @@
+{
+    "test": "ACTION_DECISION",
+    "created_at": "2026-12-15T14:12:19.380806+00:00",
+    "provider": {
+        "provider": "Google Gemini",
+        "model": "gemini-3.5-flash-lite"
+    },
+    "objective": "\n        Investigate the available buildings in the\n        Transformation category of Plan B: Terraform.\n\n        Identify the following information for each\n        available building:\n\n        - Building name\n        - Available quantity\n        - Building purpose\n\n        Use visual observations and tooltips.\n\n        Determine the necessary actions yourself.\n\n        Before clicking any user interface element,\n        move the mouse over the intended target.\n\n        Inspect the resulting tooltip to verify\n        that the target is correct.\n\n        Only click after the tooltip confirms\n        that you have identified the intended element.\n\n        You may click the Transformation category\n        button to open or close its menu.\n\n        Inspect individual buildings by hovering\n        over their icons without clicking them.\n\n        After identifying a building, store its\n        observed name, quantity and purpose using\n        the remember tool.\n\n        Use working memory to avoid repeating\n        completed investigations.\n\n        Do not repeatedly inspect the same target.\n\n        Do not select or construct buildings.\n        Do not demolish buildings.\n        Do not move the camera.\n        Do not pause the game.\n\n        Leave the Transformation menu closed\n        after completing the investigation.\n\n        Call finish_task only when all buildings\n        have been investigated and documented.\n\n        Do not invent missing information.\n        Do not claim completion prematurely.\n        ",
+    "tools": [
+        {
+            "name": "move_mouse",
+            "description": "Move the mouse to a position inside the game window without clicking. Use this to inspect tiles, buildings and tooltips.",
+            "parameters": {
+                "type": "object",
+                "properties": {
+                    "x": {
+                        "type": "integer",
+                        "minimum": 0,
+                        "description": "Horizontal pixel coordinate."
+                    },
+                    "y": {
+                        "type": "integer",
+                        "minimum": 0,
+                        "description": "Vertical pixel coordinate."
+                    }
+                },
+                "required": [
+                    "x",
+                    "y"
+                ],
+                "additionalProperties": false
+            }
+        },
+        {
+            "name": "click",
+            "description": "Click a position inside the game window. Use this to select buildings, interact with menus or place buildings on hex tiles. Inspect the current screenshot before choosing a position.",
+            "parameters": {
+                "type": "object",
+                "properties": {
+                    "x": {
+                        "type": "integer",
+                        "minimum": 0,
+                        "description": "Horizontal pixel coordinate."
+                    },
+                    "y": {
+                        "type": "integer",
+                        "minimum": 0,
+                        "description": "Vertical pixel coordinate."
+                    },
+                    "button": {
+                        "type": "string",
+                        "enum": [
+                            "left",
+                            "right"
+                        ],
+                        "description": "Mouse button to click."
+                    }
+                },
+                "required": [
+                    "x",
+                    "y",
+                    "button"
+                ],
+                "additionalProperties": false
+            }
+        },
+        {
+            "name": "wait",
+            "description": "Wait while the game continues running. Use this to allow production, transport or other game processes to progress.",
+            "parameters": {
+                "type": "object",
+                "properties": {
+                    "seconds": {
+                        "type": "number",
+                        "minimum": 0,
+                        "maximum": 30
+                    }
+                },
+                "required": [
+                    "seconds"
+                ],
+                "additionalProperties": false
+            }
+        },
+        {
+            "name": "remember",
+            "description": "Store or update information discovered during the current task. Store factual observations, useful findings and plans. Do not invent missing information.",
+            "parameters": {
+                "type": "object",
+                "properties": {
+                    "key": {
+                        "type": "string",
+                        "description": "Unique memory key.",
+                        "minLength": 1,
+                        "maxLength": 128
+                    },
+                    "value": {
+                        "type": "string",
+                        "description": "Information to store as a JSON-encoded string."
+                    }
+                },
+                "required": [
+                    "key",
+                    "value"
+                ],
+                "additionalProperties": false
+            }
+        },
+        {
+            "name": "recall",
+            "description": "Retrieve previously stored information using its memory key.",
+            "parameters": {
+                "type": "object",
+                "properties": {
+                    "key": {
+                        "type": "string",
+                        "minLength": 1,
+                        "maxLength": 128
+                    }
+                },
+                "required": [
+                    "key"
+                ],
+                "additionalProperties": false
+            }
+        },
+        {
+            "name": "list_memories",
+            "description": "List all information currently stored in working memory.",
+            "parameters": {
+                "type": "object",
+                "properties": {},
+                "required": [],
+                "additionalProperties": false
+            }
+        },
+        {
+            "name": "forget",
+            "description": "Remove incorrect, outdated or unnecessary information from memory.",
+            "parameters": {
+                "type": "object",
+                "properties": {
+                    "key": {
+                        "type": "string",
+                        "minLength": 1,
+                        "maxLength": 128
+                    }
+                },
+                "required": [
+                    "key"
+                ],
+                "additionalProperties": false
+            }
+        },
+        {
+            "name": "finish_task",
+            "description": "Finish the current task only when all objective requirements have been completed. Use the observation and action history as evidence. Do not claim success if the outcome is uncertain.",
+            "parameters": {
+                "type": "object",
+                "properties": {
+                    "summary": {
+                        "type": "string",
+                        "description": "Summary of the completed task."
+                    },
+                    "evidence": {
+                        "type": "string",
+                        "description": "Observable evidence that the objective has been completed."
+                    }
+                },
+                "required": [
+                    "summary",
+                    "evidence"
+                ],
+                "additionalProperties": false
+            }
+        }
+    ],
+    "expected_images": 3,
+    "analyzed_images": 3,
+    "total_tokens": 6975,
+    "executed_actions": 0,
+    "verified": false,
+    "results": [
+        {
+            "filename": "step_001_after.png",
+            "width": 1936,
+            "height": 1048,
+            "decision": {
+                "name": "move_mouse",
+                "arguments": {
+                    "y": 974,
+                    "x": 809
+                }
+            },
+            "raw_decision": {
+                "name": "move_mouse",
+                "arguments": {
+                    "y": 930,
+                    "x": 418
+                }
+            },
+            "coordinates": {
+                "valid": true,
+                "pixel_x": 809,
+                "pixel_y": 974,
+                "normalized_x": 418,
+                "normalized_y": 930
+            },
+            "preview": "agent_debug\\visual_test\\step_001_after_decision.png",
+            "executed": false,
+            "usage": {
+                "input_tokens": 2303,
+                "output_tokens": 22,
+                "thinking_tokens": null,
+                "total_tokens": 2325,
+                "duration_seconds": 2.334
+            }
+        },
+        {
+            "filename": "step_003_before.png",
+            "width": 1936,
+            "height": 1048,
+            "decision": {
+                "name": "move_mouse",
+                "arguments": {
+                    "x": 803,
+                    "y": 976
+                }
+            },
+            "raw_decision": {
+                "name": "move_mouse",
+                "arguments": {
+                    "x": 415,
+                    "y": 932
+                }
+            },
+            "coordinates": {
+                "valid": true,
+                "pixel_x": 803,
+                "pixel_y": 976,
+                "normalized_x": 415,
+                "normalized_y": 932
+            },
+            "preview": "agent_debug\\visual_test\\step_003_before_decision.png",
+            "executed": false,
+            "usage": {
+                "input_tokens": 2303,
+                "output_tokens": 22,
+                "thinking_tokens": null,
+                "total_tokens": 2325,
+                "duration_seconds": 3.378
+            }
+        },
+        {
+            "filename": "step_006_after.png",
+            "width": 1936,
+            "height": 1048,
+            "decision": {
+                "name": "move_mouse",
+                "arguments": {
+                    "x": 803,
+                    "y": 977
+                }
+            },
+            "raw_decision": {
+                "name": "move_mouse",
+                "arguments": {
+                    "x": 415,
+                    "y": 933
+                }
+            },
+            "coordinates": {
+                "valid": true,
+                "pixel_x": 803,
+                "pixel_y": 977,
+                "normalized_x": 415,
+                "normalized_y": 933
+            },
+            "preview": "agent_debug\\visual_test\\step_006_after_decision.png",
+            "executed": false,
+            "usage": {
+                "input_tokens": 2303,
+                "output_tokens": 22,
+                "thinking_tokens": null,
+                "total_tokens": 2325,
+                "duration_seconds": 1.811
+            }
+        }
+    ]
+}

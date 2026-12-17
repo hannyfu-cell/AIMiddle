@@ -1,0 +1,77 @@
+{
+    "provider": {
+        "provider": "Google Gemini",
+        "model": "gemini-3.5-flash-lite"
+    },
+    "objective": "\n        Inspect three different user interface elements\n        in Plan B: Terraform.\n\n        First inspect the research objective at the top.\n\n        Then inspect the population indicator\n        in the top-right corner.\n\n        Finally inspect the factory icon\n        in the bottom toolbar.\n\n        Move the mouse to each target and inspect\n        the resulting tooltip.\n\n        Use the previous action history and current\n        observation to determine your progress.\n\n        Do not click.\n        Do not repeat completed actions unnecessarily.\n\n        When all three targets have been inspected,\n        call finish_task with a summary and evidence.\n\n        Do not continue performing actions after\n        completing the objective.\n\n        Do not claim completion prematurely.\n        ",
+    "status": "FAILED",
+    "max_steps": 10,
+    "completed_steps": 2,
+    "game_actions": 2,
+    "total_tokens": 3592,
+    "duration_seconds": 28.222,
+    "completion": null,
+    "error": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+    "history": [
+        {
+            "step": 1,
+            "decision": {
+                "name": "move_mouse",
+                "arguments": {
+                    "x": 968,
+                    "y": 63
+                }
+            },
+            "raw_decision": {
+                "name": "move_mouse",
+                "arguments": {
+                    "x": 500,
+                    "y": 60
+                }
+            },
+            "result": {
+                "success": true,
+                "action": "move_mouse",
+                "camera_action": false,
+                "screen_model_invalidated": false
+            },
+            "usage": {
+                "input_tokens": 1699,
+                "output_tokens": 21,
+                "thinking_tokens": null,
+                "total_tokens": 1720,
+                "duration_seconds": 5.313
+            }
+        },
+        {
+            "step": 2,
+            "decision": {
+                "name": "move_mouse",
+                "arguments": {
+                    "x": 1809,
+                    "y": 94
+                }
+            },
+            "raw_decision": {
+                "name": "move_mouse",
+                "arguments": {
+                    "x": 935,
+                    "y": 90
+                }
+            },
+            "result": {
+                "success": true,
+                "action": "move_mouse",
+                "camera_action": false,
+                "screen_model_invalidated": false
+            },
+            "usage": {
+                "input_tokens": 1851,
+                "output_tokens": 21,
+                "thinking_tokens": null,
+                "total_tokens": 1872,
+                "duration_seconds": 4.141
+            }
+        }
+    ]
+}

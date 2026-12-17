@@ -5,3 +5,7 @@ Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
 python -m uvicorn api.server:app --reload
 
 python -m uvicorn api.server:app --host 127.0.0.1 --port 8000 --workers 1
+
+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
+
+AQ.Ab8RN6LiUEqmkjHIyKrXZko90MVYkN1-M5H40QIKSBxwMUJC5Q

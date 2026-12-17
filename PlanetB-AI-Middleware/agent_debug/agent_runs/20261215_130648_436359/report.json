@@ -1,0 +1,17 @@
+{
+    "provider": {
+        "provider": "Google Gemini",
+        "model": "gemini-3.5-flash-lite"
+    },
+    "objective": "\n        Investigate the available buildings in the\n        Transformation category of Plan B: Terraform.\n\n        Identify the following information for each\n        available building:\n\n        - Building name\n        - Available quantity\n        - Building purpose\n\n        Use visual observations and tooltips.\n\n        Determine the necessary actions yourself.\n\n        Before clicking any user interface element,\n        move the mouse over the intended target.\n\n        Inspect the resulting tooltip to verify\n        that the target is correct.\n\n        Only click after the tooltip confirms\n        that you have identified the intended element.\n\n        If a click is rejected, do not repeat\n        the same click.\n\n        Investigate alternative targets by hovering\n        and reading their tooltips.\n\n        Use visual verification instead of guessing\n        click coordinates.\n\n        Remember information discovered during\n        previous steps.\n\n        You may click the Transformation category\n        button to open or close its menu.\n\n        Inspect individual buildings by hovering\n        over their icons without clicking them.\n\n        Do not select or construct buildings.\n        Do not demolish buildings.\n        Do not move the camera.\n        Do not pause the game.\n\n        Leave the Transformation menu closed\n        after completing the investigation.\n\n        When the investigation is complete,\n        call finish_task.\n\n        Include all discovered building names,\n        quantities and purposes in your summary\n        and evidence.\n\n        Do not invent missing information.\n        Do not claim completion prematurely.\n        ",
+    "status": "FAILED",
+    "max_steps": 25,
+    "completed_steps": 0,
+    "game_actions": 0,
+    "rejected_decisions": 0,
+    "total_tokens": 0,
+    "duration_seconds": 3.269,
+    "completion": null,
+    "error": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+    "history": []
+}

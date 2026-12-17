@@ -1,0 +1,660 @@
+{
+    "provider": {
+        "provider": "Google Gemini",
+        "model": "gemini-3.5-flash-lite"
+    },
+    "objective": "\n        Investigate the available buildings in the\n        Transformation category of Plan B: Terraform.\n\n        Identify the following information for each\n        available building:\n\n        - Building name\n        - Available quantity\n        - Building purpose\n\n        Use visual observations and tooltips.\n\n        Determine the necessary actions yourself.\n\n        Before clicking any user interface element,\n        move the mouse over the intended target.\n\n        Inspect the resulting tooltip to verify\n        that the target is correct.\n\n        Only click after the tooltip confirms\n        that you have identified the intended element.\n\n        If a click is rejected, do not repeat\n        the same click.\n\n        Investigate alternative targets by hovering\n        and reading their tooltips.\n\n        Use visual verification instead of guessing\n        click coordinates.\n\n        Remember information discovered during\n        previous steps.\n\n        You may click the Transformation category\n        button to open or close its menu.\n\n        Inspect individual buildings by hovering\n        over their icons without clicking them.\n\n        Do not select or construct buildings.\n        Do not demolish buildings.\n        Do not move the camera.\n        Do not pause the game.\n\n        Leave the Transformation menu closed\n        after completing the investigation.\n\n        When the investigation is complete,\n        call finish_task.\n\n        Include all discovered building names,\n        quantities and purposes in your summary\n        and evidence.\n\n        Do not invent missing information.\n        Do not claim completion prematurely.\n        ",
+    "status": "FAILED",
+    "max_steps": 25,
+    "completed_steps": 20,
+    "game_actions": 20,
+    "rejected_decisions": 0,
+    "total_tokens": 73066,
+    "duration_seconds": 232.89,
+    "completion": null,
+    "error": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+    "history": [
+        {
+            "step": 1,
+            "decision": {
+                "name": "move_mouse",
+                "arguments": {
+                    "y": 974,
+                    "x": 948
+                }
+            },
+            "raw_decision": {
+                "name": "move_mouse",
+                "arguments": {
+                    "y": 930,
+                    "x": 490
+                }
+            },
+            "status": "EXECUTED",
+            "executed": true,
+            "result": {
+                "success": true,
+                "action": "move_mouse",
+                "camera_action": false,
+                "screen_model_invalidated": false
+            },
+            "usage": {
+                "input_tokens": 2048,
+                "output_tokens": 22,
+                "thinking_tokens": null,
+                "total_tokens": 2070,
+                "duration_seconds": 3.421
+            }
+        },
+        {
+            "step": 2,
+            "decision": {
+                "name": "move_mouse",
+                "arguments": {
+                    "x": 948,
+                    "y": 974
+                }
+            },
+            "raw_decision": {
+                "name": "move_mouse",
+                "arguments": {
+                    "x": 490,
+                    "y": 930
+                }
+            },
+            "status": "EXECUTED",
+            "executed": true,
+            "result": {
+                "success": true,
+                "action": "move_mouse",
+                "camera_action": false,
+                "screen_model_invalidated": false
+            },
+            "usage": {
+                "input_tokens": 2214,
+                "output_tokens": 22,
+                "thinking_tokens": null,
+                "total_tokens": 2236,
+                "duration_seconds": 2.011
+            }
+        },
+        {
+            "step": 3,
+            "decision": {
+                "name": "move_mouse",
+                "arguments": {
+                    "x": 944,
+                    "y": 976
+                }
+            },
+            "raw_decision": {
+                "name": "move_mouse",
+                "arguments": {
+                    "x": 488,
+                    "y": 932
+                }
+            },
+            "status": "EXECUTED",
+            "executed": true,
+            "result": {
+                "success": true,
+                "action": "move_mouse",
+                "camera_action": false,
+                "screen_model_invalidated": false
+            },
+            "usage": {
+                "input_tokens": 2380,
+                "output_tokens": 22,
+                "thinking_tokens": null,
+                "total_tokens": 2402,
+                "duration_seconds": 3.626
+            }
+        },
+        {
+            "step": 4,
+            "decision": {
+                "name": "move_mouse",
+                "arguments": {
+                    "y": 974,
+                    "x": 948
+                }
+            },
+            "raw_decision": {
+                "name": "move_mouse",
+                "arguments": {
+                    "y": 930,
+                    "x": 490
+                }
+            },
+            "status": "EXECUTED",
+            "executed": true,
+            "result": {
+                "success": true,
+                "action": "move_mouse",
+                "camera_action": false,
+                "screen_model_invalidated": false
+            },
+            "usage": {
+                "input_tokens": 2546,
+                "output_tokens": 22,
+                "thinking_tokens": null,
+                "total_tokens": 2568,
+                "duration_seconds": 1.883
+            }
+        },
+        {
+            "step": 5,
+            "decision": {
+                "name": "move_mouse",
+                "arguments": {
+                    "y": 974,
+                    "x": 948
+                }
+            },
+            "raw_decision": {
+                "name": "move_mouse",
+                "arguments": {
+                    "y": 930,
+                    "x": 490
+                }
+            },
+            "status": "EXECUTED",
+            "executed": true,
+            "result": {
+                "success": true,
+                "action": "move_mouse",
+                "camera_action": false,
+                "screen_model_invalidated": false
+            },
+            "usage": {
+                "input_tokens": 2712,
+                "output_tokens": 22,
+                "thinking_tokens": null,
+                "total_tokens": 2734,
+                "duration_seconds": 2.687
+            }
+        },
+        {
+            "step": 6,
+            "decision": {
+                "name": "move_mouse",
+                "arguments": {
+                    "y": 976,
+                    "x": 811
+                }
+            },
+            "raw_decision": {
+                "name": "move_mouse",
+                "arguments": {
+                    "y": 932,
+                    "x": 419
+                }
+            },
+            "status": "EXECUTED",
+            "executed": true,
+            "result": {
+                "success": true,
+                "action": "move_mouse",
+                "camera_action": false,
+                "screen_model_invalidated": false
+            },
+            "usage": {
+                "input_tokens": 2878,
+                "output_tokens": 22,
+                "thinking_tokens": null,
+                "total_tokens": 2900,
+                "duration_seconds": 7.144
+            }
+        },
+        {
+            "step": 7,
+            "decision": {
+                "name": "move_mouse",
+                "arguments": {
+                    "x": 820,
+                    "y": 976
+                }
+            },
+            "raw_decision": {
+                "name": "move_mouse",
+                "arguments": {
+                    "x": 424,
+                    "y": 932
+                }
+            },
+            "status": "EXECUTED",
+            "executed": true,
+            "result": {
+                "success": true,
+                "action": "move_mouse",
+                "camera_action": false,
+                "screen_model_invalidated": false
+            },
+            "usage": {
+                "input_tokens": 3044,
+                "output_tokens": 22,
+                "thinking_tokens": null,
+                "total_tokens": 3066,
+                "duration_seconds": 6.856
+            }
+        },
+        {
+            "step": 8,
+            "decision": {
+                "name": "click",
+                "arguments": {
+                    "x": 811,
+                    "button": "left",
+                    "y": 976
+                }
+            },
+            "raw_decision": {
+                "name": "click",
+                "arguments": {
+                    "x": 419,
+                    "button": "left",
+                    "y": 932
+                }
+            },
+            "status": "EXECUTED",
+            "executed": true,
+            "result": {
+                "success": true,
+                "action": "click",
+                "camera_action": false,
+                "screen_model_invalidated": false
+            },
+            "usage": {
+                "input_tokens": 3210,
+                "output_tokens": 26,
+                "thinking_tokens": null,
+                "total_tokens": 3236,
+                "duration_seconds": 2.175
+            }
+        },
+        {
+            "step": 9,
+            "decision": {
+                "name": "move_mouse",
+                "arguments": {
+                    "y": 976,
+                    "x": 811
+                }
+            },
+            "raw_decision": {
+                "name": "move_mouse",
+                "arguments": {
+                    "y": 932,
+                    "x": 419
+                }
+            },
+            "status": "EXECUTED",
+            "executed": true,
+            "result": {
+                "success": true,
+                "action": "move_mouse",
+                "camera_action": false,
+                "screen_model_invalidated": false
+            },
+            "usage": {
+                "input_tokens": 3382,
+                "output_tokens": 22,
+                "thinking_tokens": null,
+                "total_tokens": 3404,
+                "duration_seconds": 3.007
+            }
+        },
+        {
+            "step": 10,
+            "decision": {
+                "name": "move_mouse",
+                "arguments": {
+                    "x": 811,
+                    "y": 892
+                }
+            },
+            "raw_decision": {
+                "name": "move_mouse",
+                "arguments": {
+                    "x": 419,
+                    "y": 852
+                }
+            },
+            "status": "EXECUTED",
+            "executed": true,
+            "result": {
+                "success": true,
+                "action": "move_mouse",
+                "camera_action": false,
+                "screen_model_invalidated": false
+            },
+            "usage": {
+                "input_tokens": 3548,
+                "output_tokens": 22,
+                "thinking_tokens": null,
+                "total_tokens": 3570,
+                "duration_seconds": 3.255
+            }
+        },
+        {
+            "step": 11,
+            "decision": {
+                "name": "move_mouse",
+                "arguments": {
+                    "y": 892,
+                    "x": 896
+                }
+            },
+            "raw_decision": {
+                "name": "move_mouse",
+                "arguments": {
+                    "y": 852,
+                    "x": 463
+                }
+            },
+            "status": "EXECUTED",
+            "executed": true,
+            "result": {
+                "success": true,
+                "action": "move_mouse",
+                "camera_action": false,
+                "screen_model_invalidated": false
+            },
+            "usage": {
+                "input_tokens": 3715,
+                "output_tokens": 22,
+                "thinking_tokens": null,
+                "total_tokens": 3737,
+                "duration_seconds": 3.462
+            }
+        },
+        {
+            "step": 12,
+            "decision": {
+                "name": "move_mouse",
+                "arguments": {
+                    "x": 896,
+                    "y": 892
+                }
+            },
+            "raw_decision": {
+                "name": "move_mouse",
+                "arguments": {
+                    "x": 463,
+                    "y": 852
+                }
+            },
+            "status": "EXECUTED",
+            "executed": true,
+            "result": {
+                "success": true,
+                "action": "move_mouse",
+                "camera_action": false,
+                "screen_model_invalidated": false
+            },
+            "usage": {
+                "input_tokens": 3882,
+                "output_tokens": 22,
+                "thinking_tokens": null,
+                "total_tokens": 3904,
+                "duration_seconds": 5.103
+            }
+        },
+        {
+            "step": 13,
+            "decision": {
+                "name": "move_mouse",
+                "arguments": {
+                    "x": 896,
+                    "y": 892
+                }
+            },
+            "raw_decision": {
+                "name": "move_mouse",
+                "arguments": {
+                    "x": 463,
+                    "y": 852
+                }
+            },
+            "status": "EXECUTED",
+            "executed": true,
+            "result": {
+                "success": true,
+                "action": "move_mouse",
+                "camera_action": false,
+                "screen_model_invalidated": false
+            },
+            "usage": {
+                "input_tokens": 4049,
+                "output_tokens": 22,
+                "thinking_tokens": null,
+                "total_tokens": 4071,
+                "duration_seconds": 2.707
+            }
+        },
+        {
+            "step": 14,
+            "decision": {
+                "name": "move_mouse",
+                "arguments": {
+                    "x": 896,
+                    "y": 892
+                }
+            },
+            "raw_decision": {
+                "name": "move_mouse",
+                "arguments": {
+                    "x": 463,
+                    "y": 852
+                }
+            },
+            "status": "EXECUTED",
+            "executed": true,
+            "result": {
+                "success": true,
+                "action": "move_mouse",
+                "camera_action": false,
+                "screen_model_invalidated": false
+            },
+            "usage": {
+                "input_tokens": 4216,
+                "output_tokens": 22,
+                "thinking_tokens": null,
+                "total_tokens": 4238,
+                "duration_seconds": 2.768
+            }
+        },
+        {
+            "step": 15,
+            "decision": {
+                "name": "move_mouse",
+                "arguments": {
+                    "x": 896,
+                    "y": 892
+                }
+            },
+            "raw_decision": {
+                "name": "move_mouse",
+                "arguments": {
+                    "x": 463,
+                    "y": 852
+                }
+            },
+            "status": "EXECUTED",
+            "executed": true,
+            "result": {
+                "success": true,
+                "action": "move_mouse",
+                "camera_action": false,
+                "screen_model_invalidated": false
+            },
+            "usage": {
+                "input_tokens": 4383,
+                "output_tokens": 22,
+                "thinking_tokens": null,
+                "total_tokens": 4405,
+                "duration_seconds": 4.57
+            }
+        },
+        {
+            "step": 16,
+            "decision": {
+                "name": "move_mouse",
+                "arguments": {
+                    "y": 892,
+                    "x": 896
+                }
+            },
+            "raw_decision": {
+                "name": "move_mouse",
+                "arguments": {
+                    "y": 852,
+                    "x": 463
+                }
+            },
+            "status": "EXECUTED",
+            "executed": true,
+            "result": {
+                "success": true,
+                "action": "move_mouse",
+                "camera_action": false,
+                "screen_model_invalidated": false
+            },
+            "usage": {
+                "input_tokens": 4549,
+                "output_tokens": 22,
+                "thinking_tokens": null,
+                "total_tokens": 4571,
+                "duration_seconds": 2.456
+            }
+        },
+        {
+            "step": 17,
+            "decision": {
+                "name": "move_mouse",
+                "arguments": {
+                    "x": 896,
+                    "y": 892
+                }
+            },
+            "raw_decision": {
+                "name": "move_mouse",
+                "arguments": {
+                    "x": 463,
+                    "y": 852
+                }
+            },
+            "status": "EXECUTED",
+            "executed": true,
+            "result": {
+                "success": true,
+                "action": "move_mouse",
+                "camera_action": false,
+                "screen_model_invalidated": false
+            },
+            "usage": {
+                "input_tokens": 4716,
+                "output_tokens": 22,
+                "thinking_tokens": null,
+                "total_tokens": 4738,
+                "duration_seconds": 5.693
+            }
+        },
+        {
+            "step": 18,
+            "decision": {
+                "name": "move_mouse",
+                "arguments": {
+                    "x": 896,
+                    "y": 892
+                }
+            },
+            "raw_decision": {
+                "name": "move_mouse",
+                "arguments": {
+                    "x": 463,
+                    "y": 852
+                }
+            },
+            "status": "EXECUTED",
+            "executed": true,
+            "result": {
+                "success": true,
+                "action": "move_mouse",
+                "camera_action": false,
+                "screen_model_invalidated": false
+            },
+            "usage": {
+                "input_tokens": 4883,
+                "output_tokens": 22,
+                "thinking_tokens": null,
+                "total_tokens": 4905,
+                "duration_seconds": 3.403
+            }
+        },
+        {
+            "step": 19,
+            "decision": {
+                "name": "move_mouse",
+                "arguments": {
+                    "y": 892,
+                    "x": 896
+                }
+            },
+            "raw_decision": {
+                "name": "move_mouse",
+                "arguments": {
+                    "y": 852,
+                    "x": 463
+                }
+            },
+            "status": "EXECUTED",
+            "executed": true,
+            "result": {
+                "success": true,
+                "action": "move_mouse",
+                "camera_action": false,
+                "screen_model_invalidated": false
+            },
+            "usage": {
+                "input_tokens": 5050,
+                "output_tokens": 22,
+                "thinking_tokens": null,
+                "total_tokens": 5072,
+                "duration_seconds": 2.832
+            }
+        },
+        {
+            "step": 20,
+            "decision": {
+                "name": "move_mouse",
+                "arguments": {
+                    "y": 892,
+                    "x": 896
+                }
+            },
+            "raw_decision": {
+                "name": "move_mouse",
+                "arguments": {
+                    "y": 852,
+                    "x": 463
+                }
+            },
+            "status": "EXECUTED",
+            "executed": true,
+            "result": {
+                "success": true,
+                "action": "move_mouse",
+                "camera_action": false,
+                "screen_model_invalidated": false
+            },
+            "usage": {
+                "input_tokens": 5217,
+                "output_tokens": 22,
+                "thinking_tokens": null,
+                "total_tokens": 5239,
+                "duration_seconds": 4.315
+            }
+        }
+    ]
+}

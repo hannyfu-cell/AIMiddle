@@ -1,0 +1,139 @@
+{
+    "provider": {
+        "provider": "Google Gemini",
+        "model": "gemini-3.5-flash-lite"
+    },
+    "width": 1936,
+    "height": 1048,
+    "target_count": 6,
+    "successful_requests": 6,
+    "total_tokens": 7694,
+    "results": [
+        {
+            "target": "Center of the research objective text",
+            "normalized": {
+                "x": 520,
+                "y": 82
+            },
+            "pixel": {
+                "x": 1006,
+                "y": 86
+            },
+            "usage": {
+                "input_tokens": 1258,
+                "output_tokens": 21,
+                "thinking_tokens": null,
+                "total_tokens": 1279,
+                "duration_seconds": 2.464
+            },
+            "target_verified": false,
+            "number": 1,
+            "success": true
+        },
+        {
+            "target": "Center of the population number in the top-right panel",
+            "normalized": {
+                "x": 949,
+                "y": 93
+            },
+            "pixel": {
+                "x": 1836,
+                "y": 97
+            },
+            "usage": {
+                "input_tokens": 1263,
+                "output_tokens": 21,
+                "thinking_tokens": null,
+                "total_tokens": 1284,
+                "duration_seconds": 1.689
+            },
+            "target_verified": false,
+            "number": 2,
+            "success": true
+        },
+        {
+            "target": "Information icon in the bottom-left menu",
+            "normalized": {
+                "x": 20,
+                "y": 871
+            },
+            "pixel": {
+                "x": 39,
+                "y": 912
+            },
+            "usage": {
+                "input_tokens": 1260,
+                "output_tokens": 21,
+                "thinking_tokens": null,
+                "total_tokens": 1281,
+                "duration_seconds": 1.769
+            },
+            "target_verified": false,
+            "number": 3,
+            "success": true
+        },
+        {
+            "target": "Planet or globe icon in the bottom-left menu",
+            "normalized": {
+                "x": 90,
+                "y": 871
+            },
+            "pixel": {
+                "x": 174,
+                "y": 912
+            },
+            "usage": {
+                "input_tokens": 1262,
+                "output_tokens": 21,
+                "thinking_tokens": null,
+                "total_tokens": 1283,
+                "duration_seconds": 1.327
+            },
+            "target_verified": false,
+            "number": 4,
+            "success": true
+        },
+        {
+            "target": "Factory building icon in the bottom toolbar",
+            "normalized": {
+                "x": 419,
+                "y": 932
+            },
+            "pixel": {
+                "x": 811,
+                "y": 976
+            },
+            "usage": {
+                "input_tokens": 1259,
+                "output_tokens": 22,
+                "thinking_tokens": null,
+                "total_tokens": 1281,
+                "duration_seconds": 1.576
+            },
+            "target_verified": false,
+            "number": 5,
+            "success": true
+        },
+        {
+            "target": "Bulldozer icon at the right end of the bottom toolbar",
+            "normalized": {
+                "x": 650,
+                "y": 931
+            },
+            "pixel": {
+                "x": 1258,
+                "y": 975
+            },
+            "usage": {
+                "input_tokens": 1264,
+                "output_tokens": 22,
+                "thinking_tokens": null,
+                "total_tokens": 1286,
+                "duration_seconds": 2.058
+            },
+            "target_verified": false,
+            "number": 6,
+            "success": true
+        }
+    ]
+}
